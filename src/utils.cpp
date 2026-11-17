@@ -2,8 +2,6 @@
 #include <cstdlib>
 #include <iostream>
 
-#define macros_swap(type, x, y) do{type t; t = x; x = y; y = t;}while(0)
-
 using std::cin;
 
 void clearScreen(void){
@@ -15,9 +13,9 @@ void clearScreen(void){
 }
 int enterInt(int& n) {
 	if (!(cin >> n)) {
-    	cin.clear();
-        cin.ignore(10000, '\n');
-        return 1;
+		cin.clear();
+		cin.ignore(10000, '\n');
+		return 1;
 	}
 	return 0;
 }

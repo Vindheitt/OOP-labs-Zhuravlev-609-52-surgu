@@ -28,15 +28,14 @@ class DebugList: public AddrList{
 };
 //-----------------------------------------
 int main() {
-    int userChoose;
-
-    int index;
-    addrType_t t;
-    BaseAddr *item;
-    DebugList dl;
-    std::string pattern;
-    //AddrList dl;
-    //List list;
+	int userChoose;
+	addrType_t t;
+	int index;
+	BaseAddr *item;
+	DebugList dl;
+	std::string pattern;
+	//AddrList dl;
+	//List list;
 	do {
 		dl.Menu();
 		enterInt(userChoose);
@@ -45,14 +44,14 @@ int main() {
 			case 1:
 				t = dl.typeChoose();
 				item = BaseAddr::createAddr(t);
-            	if (!item)
-             		break;
-             	item->Input();
+				if (!item)
+			 		break;
+			 	item->Input();
 				dl.Add(item);
 				break;
 			case 2:
 				dl.PrintList();
-			    do{
+				do{
 					cout << format("Choose index num: ");
 				}while(enterInt(index));
 				dl.Delete(index);
@@ -61,7 +60,7 @@ int main() {
 				t = dl.typeChoose();
 				item = BaseAddr::createAddr(t);
 				if (!item)
-             		break;
+			 		break;
 				item->Input();
 				dl.PrintList();
 				do{
